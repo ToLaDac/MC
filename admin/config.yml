@@ -1,0 +1,154 @@
+# Cấu hình trang quản trị /admin (Sveltia CMS, tương thích Decap CMS)
+# Mỗi lần bấm "Save/Publish", nội dung được commit vào GitHub và Netlify tự cập nhật website.
+
+backend:
+  name: github
+  repo: ToLaDac/MC
+  branch: main
+  commit_messages:
+    update: "Cập nhật {{collection}} “{{slug}}”"
+    uploadMedia: "Tải ảnh lên “{{path}}”"
+    deleteMedia: "Xoá ảnh “{{path}}”"
+
+media_folder: images/uploads
+public_folder: /images/uploads
+logo_url: /images/favicon.png
+
+collections:
+  - name: noi-dung
+    label: Nội dung website
+    editor:
+      preview: false
+    files:
+      # ---------- Thông tin chung ----------
+      - name: settings
+        label: "1. Thông tin chung & liên hệ"
+        file: content/settings.json
+        fields:
+          - { name: name, label: "Họ và tên", widget: string }
+          - { name: short_name, label: "Tên ngắn (hiện trên tab trình duyệt)", widget: string }
+          - { name: roles, label: "Vai trò (chữ chạy ở đầu trang)", widget: list, field: { name: role, label: "Vai trò", widget: string } }
+          - { name: tagline, label: "Câu giới thiệu ngắn", widget: text }
+          - { name: hero_image, label: "Ảnh lớn đầu trang (nên chọn ảnh dọc)", widget: image }
+          - { name: phone, label: "Số điện thoại", widget: string }
+          - { name: zalo, label: "Số Zalo", widget: string }
+          - { name: email, label: "Email", widget: string }
+          - { name: facebook, label: "Link Facebook (để trống nếu không có)", widget: string, required: false }
+          - { name: tiktok, label: "Link TikTok", widget: string, required: false }
+          - { name: youtube, label: "Link kênh YouTube", widget: string, required: false }
+          - { name: marquee, label: "Dải chữ chạy màu vàng", widget: list, field: { name: item, label: "Dòng chữ", widget: string } }
+
+      # ---------- Giới thiệu ----------
+      - name: about
+        label: "2. Giới thiệu"
+        file: content/about.json
+        fields:
+          - { name: heading, label: "Tiêu đề", widget: string }
+          - { name: image, label: "Ảnh chân dung", widget: image }
+          - { name: bio, label: "Đoạn giới thiệu (cách 1 dòng trống để xuống đoạn)", widget: text }
+          - name: facts
+            label: "Thông tin nhanh"
+            widget: list
+            fields:
+              - { name: label, label: "Nhãn", widget: string }
+              - { name: value, label: "Nội dung", widget: string }
+          - name: stats
+            label: "Con số nổi bật"
+            widget: list
+            fields:
+              - { name: prefix, label: "Chữ đứng trước (vd: Top )", widget: string, required: false }
+              - { name: number, label: "Con số", widget: number, value_type: int }
+              - { name: suffix, label: "Chữ đứng sau (vd: +)", widget: string, required: false }
+              - { name: label, label: "Mô tả", widget: string }
+
+      # ---------- Lĩnh vực ----------
+      - name: services
+        label: "3. Lĩnh vực dẫn chương trình"
+        file: content/services.json
+        fields:
+          - name: items
+            label: "Lĩnh vực"
+            widget: list
+            fields:
+              - name: icon
+                label: "Biểu tượng"
+                widget: select
+                options:
+                  - { label: "Micro", value: mic }
+                  - { label: "Cúp", value: trophy }
+                  - { label: "Nốt nhạc", value: music }
+                  - { label: "Trường học", value: school }
+                  - { label: "Cặp tài liệu", value: briefcase }
+                  - { label: "Tai nghe", value: headphones }
+                  - { label: "Ngôi sao", value: star }
+              - { name: title, label: "Tên lĩnh vực", widget: string }
+              - { name: description, label: "Mô tả", widget: text }
+
+      # ---------- Thành tích ----------
+      - name: achievements
+        label: "4. Thành tích & hoạt động"
+        file: content/achievements.json
+        fields:
+          - name: highlights
+            label: "Thành tích nổi bật"
+            widget: list
+            fields:
+              - name: type
+                label: "Loại"
+                widget: select
+                options:
+                  - { label: "Giải thưởng", value: award }
+                  - { label: "Đào tạo", value: training }
+                  - { label: "Vai trò", value: role }
+              - { name: title, label: "Thành tích", widget: string }
+              - { name: detail, label: "Chi tiết", widget: string, required: false }
+          - { name: activities, label: "Hoạt động ngoại khoá", widget: list, field: { name: item, label: "Hoạt động", widget: string } }
+
+      # ---------- Sự kiện ----------
+      - name: events
+        label: "5. Chương trình đã dẫn"
+        file: content/events.json
+        fields:
+          - { name: categories, label: "Danh mục (nút lọc)", widget: list, field: { name: category, label: "Danh mục", widget: string } }
+          - name: items
+            label: "Chương trình (mới nhất để lên đầu)"
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: "Tên chương trình", widget: string }
+              - { name: category, label: "Danh mục (gõ đúng như một danh mục ở trên)", widget: string }
+              - { name: image, label: "Ảnh (không bắt buộc)", widget: image, required: false }
+              - { name: description, label: "Mô tả ngắn", widget: string, required: false }
+
+      # ---------- Thư viện ảnh ----------
+      - name: gallery
+        label: "6. Thư viện ảnh"
+        file: content/gallery.json
+        fields:
+          - name: items
+            label: "Ảnh"
+            widget: list
+            summary: "{{fields.caption}}"
+            fields:
+              - { name: image, label: "Ảnh", widget: image }
+              - { name: caption, label: "Chú thích", widget: string, required: false }
+
+      # ---------- Video & báo chí ----------
+      - name: media
+        label: "7. Video & báo chí"
+        file: content/media.json
+        fields:
+          - name: videos
+            label: "Video YouTube"
+            widget: list
+            fields:
+              - { name: title, label: "Tên video", widget: string }
+              - { name: url, label: "Link YouTube (dán link, có thể kèm &t=… để bắt đầu từ phút mong muốn)", widget: string }
+          - name: press
+            label: "Báo chí đưa tin"
+            widget: list
+            fields:
+              - { name: title, label: "Tiêu đề bài báo", widget: string }
+              - { name: source, label: "Tên báo", widget: string }
+              - { name: url, label: "Link bài báo", widget: string }
+              - { name: image, label: "Ảnh minh hoạ", widget: image, required: false }

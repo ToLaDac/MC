@@ -1,0 +1,19 @@
+{
+  "categories": ["Hội thảo & Talkshow", "Cuộc thi", "Âm nhạc", "Truyền thông", "Sinh viên & Cộng đồng"],
+  "items": [
+    { "title": "Hội thảo EdTech Expo 2025", "category": "Hội thảo & Talkshow", "image": "images/uploads/edtech-expo-1.jpg", "description": "Phòng hội thảo \"Chân dung nhà giáo dục mới trong thời đại công nghệ\"." },
+    { "title": "Chung kết Olympia Whiz League", "category": "Cuộc thi", "image": "", "description": "MC đêm chung kết cuộc thi kiến thức." },
+    { "title": "Workshop: Học tập & nghiên cứu lý luận chính trị trong CTĐT đại học tại Mỹ", "category": "Hội thảo & Talkshow", "image": "images/uploads/talkshow-alumni-2.jpg", "description": "Trao đổi góc nhìn từ sinh viên." },
+    { "title": "Minishow \"Cánh én tuổi thơ\"", "category": "Âm nhạc", "image": "images/uploads/red-music-society.jpg", "description": "Chương trình âm nhạc do Red Music Society tổ chức." },
+    { "title": "Dự án mô phỏng \"Đường lên đỉnh Olympia\"", "category": "Cuộc thi", "image": "", "description": "Dự án do các bạn học sinh, sinh viên sáng lập." },
+    { "title": "Bản tin S-World", "category": "Truyền thông", "image": "", "description": "MC bản tin của Học viện Kỹ năng mềm ST Lighthouse." },
+    { "title": "Voice talent – EVN", "category": "Truyền thông", "image": "images/uploads/phong-thu-1.jpg", "description": "Thu âm, lồng tiếng cho sản phẩm truyền thông." },
+    { "title": "Tour trải nghiệm ĐH Bách Khoa Hà Nội", "category": "Sinh viên & Cộng đồng", "image": "", "description": "Dẫn tour giới thiệu trường cho học sinh, phụ huynh." },
+    { "title": "Lễ tri ân khoá 2020 – 2023", "category": "Sinh viên & Cộng đồng", "image": "", "description": "Trường THPT Nguyễn Văn Cừ." },
+    { "title": "Hoạt động tình nguyện Đông Ấm 2024", "category": "Sinh viên & Cộng đồng", "image": "", "description": "" },
+    { "title": "MC chính đội SVTN Khoa KH & CNGD", "category": "Sinh viên & Cộng đồng", "image": "", "description": "Khoa Khoa học & Công nghệ Giáo dục – ĐH Bách Khoa Hà Nội." },
+    { "title": "Lễ kiện toàn đội SVTN Khoa KH & CNGD 2023 – 2024", "category": "Sinh viên & Cộng đồng", "image": "", "description": "" },
+    { "title": "Tiệc sinh nhật đội SVTN Khoa KH & CNGD", "category": "Sinh viên & Cộng đồng", "image": "", "description": "Năm 2023 và 2024." },
+    { "title": "Chào cờ truyền thống", "category": "Sinh viên & Cộng đồng", "image": "", "description": "Ban Thông tin tuyên truyền & Đối ngoại." }
+  ]
+}

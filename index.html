@@ -3,103 +3,203 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Đồ Án 2</title>
-  <meta name="description" content="Website giới thiệu Đồ Án 2: mục tiêu, tính năng, công nghệ và thành viên nhóm.">
+  <title>MC Huyền Trang – MC · VJ · Voice Talent</title>
+  <meta name="description" content="MC Nguyễn Huyền Trang – MC/VJ, voice talent. Dẫn hội thảo, talkshow, cuộc thi, đêm nhạc, sự kiện sinh viên và doanh nghiệp. Liên hệ mời dẫn chương trình.">
+  <meta property="og:title" content="MC Huyền Trang – MC · VJ · Voice Talent">
+  <meta property="og:description" content="Dẫn dắt mỗi chương trình bằng sự chỉn chu, linh hoạt và năng lượng tích cực.">
+  <meta property="og:image" content="images/uploads/chan-dung-ghe-nen-do.jpg">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#5e0b17">
+  <link rel="icon" href="images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="nav">
+  <!-- Thanh điều hướng -->
+  <header class="nav" id="nav">
     <div class="container nav__inner">
-      <a href="#" class="logo">Đồ Án <span>2</span></a>
-      <button class="nav__toggle" aria-label="Mở menu" aria-expanded="false">☰</button>
-      <nav class="nav__links">
+      <a href="#top" class="logo"><span class="logo__mark">HT</span><span class="logo__text">Huyền Trang<small>MC · VJ</small></span></a>
+      <nav class="nav__links" id="nav-links">
         <a href="#gioi-thieu">Giới thiệu</a>
-        <a href="#tinh-nang">Tính năng</a>
-        <a href="#cong-nghe">Công nghệ</a>
-        <a href="#thanh-vien">Thành viên</a>
-        <a href="#lien-he">Liên hệ</a>
+        <a href="#dich-vu">Lĩnh vực</a>
+        <a href="#thanh-tich">Thành tích</a>
+        <a href="#su-kien">Sự kiện</a>
+        <a href="#thu-vien">Thư viện</a>
+        <a href="#video">Video</a>
+        <a href="#lien-he" class="nav__cta">Mời dẫn chương trình</a>
       </nav>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Mở menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </header>
 
-  <main>
+  <main id="top">
+    <!-- Ảnh lớn đầu trang -->
     <section class="hero">
-      <div class="container">
-        <p class="hero__tag">Đồ án môn học</p>
-        <h1>Tên đề tài của bạn đặt ở đây</h1>
-        <p class="hero__sub">Một câu ngắn mô tả đồ án giải quyết vấn đề gì và dành cho ai.</p>
-        <div class="hero__actions">
-          <a href="#gioi-thieu" class="btn btn--primary">Tìm hiểu thêm</a>
-          <a href="#lien-he" class="btn btn--ghost">Liên hệ</a>
+      <div class="hero__glow"></div>
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="eyebrow reveal">Xin chào, mình là</p>
+          <h1 class="hero__name reveal" data-bind="settings.name">Nguyễn Huyền Trang</h1>
+          <p class="hero__roles reveal"><span class="hero__role" id="role-rotator">MC</span><span class="caret"></span></p>
+          <p class="hero__tagline reveal" data-bind="settings.tagline"></p>
+          <div class="hero__actions reveal">
+            <a href="#lien-he" class="btn btn--gold">Mời dẫn chương trình</a>
+            <a href="#video" class="btn btn--line"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>Xem video</a>
+          </div>
+          <ul class="hero__quick reveal" id="hero-quick"></ul>
+        </div>
+        <div class="hero__visual reveal">
+          <div class="arch"><img id="hero-img" src="images/uploads/chan-dung-ghe-nen-do.jpg" alt="MC Huyền Trang"></div>
+          <div class="hero__badge"><strong>K40</strong><span>MC chuyên nghiệp<br>ST Lighthouse</span></div>
         </div>
       </div>
+      <a href="#gioi-thieu" class="scroll-hint" aria-label="Cuộn xuống"><span></span></a>
     </section>
 
+    <div class="marquee" aria-hidden="true"><div class="marquee__track" id="marquee"></div></div>
+
+    <!-- Giới thiệu -->
     <section id="gioi-thieu" class="section">
-      <div class="container two-col">
-        <div>
-          <h2>Giới thiệu</h2>
-          <p>Mô tả bối cảnh và lý do chọn đề tài. Vấn đề hiện tại là gì, tại sao cần giải quyết?</p>
-          <p>Mục tiêu của đồ án: liệt kê những gì nhóm muốn đạt được sau khi hoàn thành.</p>
+      <div class="container about">
+        <div class="about__media reveal">
+          <div class="frame"><img id="about-img" src="" alt="Chân dung MC Huyền Trang" loading="lazy"></div>
         </div>
-        <ul class="stats">
-          <li><strong>3</strong><span>Thành viên</span></li>
-          <li><strong>12</strong><span>Tuần thực hiện</span></li>
-          <li><strong>5</strong><span>Tính năng chính</span></li>
-        </ul>
+        <div class="about__body">
+          <p class="eyebrow reveal">Giới thiệu</p>
+          <h2 class="title reveal" id="about-heading"></h2>
+          <div class="about__bio reveal" id="about-bio"></div>
+          <dl class="facts reveal" id="about-facts"></dl>
+        </div>
       </div>
-    </section>
-
-    <section id="tinh-nang" class="section section--alt">
       <div class="container">
-        <h2>Tính năng chính</h2>
-        <div class="cards">
-          <article class="card"><div class="card__icon">🔐</div><h3>Đăng nhập</h3><p>Mô tả ngắn về tính năng này.</p></article>
-          <article class="card"><div class="card__icon">📊</div><h3>Thống kê</h3><p>Mô tả ngắn về tính năng này.</p></article>
-          <article class="card"><div class="card__icon">🔍</div><h3>Tìm kiếm</h3><p>Mô tả ngắn về tính năng này.</p></article>
-          <article class="card"><div class="card__icon">📱</div><h3>Giao diện di động</h3><p>Mô tả ngắn về tính năng này.</p></article>
-        </div>
+        <ul class="stats" id="about-stats"></ul>
       </div>
     </section>
 
-    <section id="cong-nghe" class="section">
+    <!-- Lĩnh vực -->
+    <section id="dich-vu" class="section section--dark">
       <div class="container">
-        <h2>Công nghệ sử dụng</h2>
-        <div class="tags">
-          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Git &amp; GitHub</span><span>GitHub Pages</span>
+        <div class="section__head">
+          <p class="eyebrow reveal">Lĩnh vực dẫn chương trình</p>
+          <h2 class="title reveal">Mỗi sự kiện, một <em>câu chuyện</em> riêng</h2>
         </div>
+        <div class="services" id="services"></div>
       </div>
     </section>
 
-    <section id="thanh-vien" class="section section--alt">
+    <!-- Thành tích -->
+    <section id="thanh-tich" class="section section--cream">
       <div class="container">
-        <h2>Thành viên nhóm</h2>
-        <div class="cards">
-          <article class="member"><div class="avatar">A</div><h3>Thành viên A</h3><p>Trưởng nhóm · Backend</p></article>
-          <article class="member"><div class="avatar">B</div><h3>Thành viên B</h3><p>Frontend</p></article>
-          <article class="member"><div class="avatar">C</div><h3>Thành viên C</h3><p>Kiểm thử · Tài liệu</p></article>
+        <div class="section__head">
+          <p class="eyebrow reveal">Thành tích & hoạt động</p>
+          <h2 class="title reveal">Hành trình <em>cầm mic</em></h2>
+        </div>
+        <div class="achieve">
+          <ol class="timeline" id="highlights"></ol>
+          <aside class="activities reveal">
+            <h3>Hoạt động ngoại khoá</h3>
+            <ul id="activities"></ul>
+          </aside>
         </div>
       </div>
     </section>
 
-    <section id="lien-he" class="section">
-      <div class="container narrow">
-        <h2>Liên hệ</h2>
-        <p>Gửi câu hỏi hoặc góp ý cho nhóm.</p>
-        <form class="form" id="contact-form">
-          <input type="text" name="name" placeholder="Họ và tên" required>
-          <input type="email" name="email" placeholder="Email" required>
-          <textarea name="message" rows="4" placeholder="Nội dung" required></textarea>
-          <button type="submit" class="btn btn--primary">Gửi</button>
-          <p class="form__note" id="form-note" hidden>Cảm ơn bạn! (Form demo, chưa gửi dữ liệu đi đâu.)</p>
+    <!-- Sự kiện -->
+    <section id="su-kien" class="section">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow reveal">Kinh nghiệm</p>
+          <h2 class="title reveal">Chương trình <em>đã dẫn</em></h2>
+        </div>
+        <div class="filters reveal" id="event-filters" role="tablist"></div>
+        <div class="events" id="events"></div>
+      </div>
+    </section>
+
+    <!-- Thư viện ảnh -->
+    <section id="thu-vien" class="section section--cream">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow reveal">Thư viện</p>
+          <h2 class="title reveal">Khoảnh khắc <em>trên sân khấu</em></h2>
+        </div>
+        <div class="gallery" id="gallery"></div>
+        <div class="center"><button class="btn btn--red" id="gallery-more" hidden>Xem thêm ảnh</button></div>
+      </div>
+    </section>
+
+    <!-- Video & báo chí -->
+    <section id="video" class="section section--dark">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow reveal">Video & Báo chí</p>
+          <h2 class="title reveal">Xem Trang <em>dẫn chương trình</em></h2>
+        </div>
+        <div class="videos" id="videos"></div>
+        <div class="press" id="press"></div>
+      </div>
+    </section>
+
+    <!-- Liên hệ -->
+    <section id="lien-he" class="section contact">
+      <div class="container contact__inner">
+        <div class="contact__info">
+          <p class="eyebrow reveal">Liên hệ</p>
+          <h2 class="title reveal">Cùng tạo nên một <em>chương trình đáng nhớ</em></h2>
+          <p class="reveal">Gửi thông tin sự kiện, Trang sẽ phản hồi trong thời gian sớm nhất. Hoặc liên hệ trực tiếp:</p>
+          <ul class="contact__list reveal" id="contact-list"></ul>
+        </div>
+        <form class="booking reveal" name="booking" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="booking-form">
+          <input type="hidden" name="form-name" value="booking">
+          <p hidden><label>Đừng điền ô này: <input name="bot-field"></label></p>
+          <h3>Đặt lịch MC</h3>
+          <div class="booking__grid">
+            <label>Họ và tên *<input type="text" name="name" required autocomplete="name"></label>
+            <label>Số điện thoại / Zalo *<input type="tel" name="phone" required autocomplete="tel" pattern="[0-9 +().-]{8,}"></label>
+            <label>Email<input type="email" name="email" autocomplete="email"></label>
+            <label>Loại sự kiện
+              <select name="event_type">
+                <option>Hội thảo / Talkshow</option>
+                <option>Cuộc thi / Gameshow</option>
+                <option>Đêm nhạc / Minishow</option>
+                <option>Sự kiện trường học / sinh viên</option>
+                <option>Sự kiện doanh nghiệp</option>
+                <option>Voice talent / Thu âm</option>
+                <option>Khác</option>
+              </select>
+            </label>
+            <label>Ngày tổ chức<input type="date" name="date"></label>
+            <label>Địa điểm<input type="text" name="location"></label>
+          </div>
+          <label>Nội dung<textarea name="message" rows="4" placeholder="Quy mô, thời lượng, ngôn ngữ dẫn…"></textarea></label>
+          <button type="submit" class="btn btn--gold btn--block">Gửi yêu cầu</button>
+          <p class="booking__status" id="booking-status" role="status"></p>
         </form>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="container">© <span id="year"></span> Đồ Án 2</div>
+    <div class="container footer__inner">
+      <a href="#top" class="logo"><span class="logo__mark">HT</span><span class="logo__text">Huyền Trang<small>MC · VJ</small></span></a>
+      <p>© <span id="year"></span> <span data-bind="settings.name">Nguyễn Huyền Trang</span>. All rights reserved.</p>
+      <div class="footer__social" id="footer-social"></div>
+    </div>
   </footer>
+
+  <!-- Nút liên hệ nhanh -->
+  <div class="floating" id="floating"></div>
+  <button class="to-top" id="to-top" aria-label="Lên đầu trang">↑</button>
+
+  <!-- Xem ảnh phóng to -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox__close" aria-label="Đóng">×</button>
+    <button class="lightbox__nav lightbox__prev" aria-label="Ảnh trước">‹</button>
+    <figure><img alt=""><figcaption></figcaption></figure>
+    <button class="lightbox__nav lightbox__next" aria-label="Ảnh sau">›</button>
+  </div>
 
   <script src="script.js"></script>
 </body>

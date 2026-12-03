@@ -1,0 +1,13 @@
+{
+  "videos": [
+    { "title": "Video dẫn chương trình", "url": "https://www.youtube.com/watch?v=hKnhG_KH-M8&t=5523s" }
+  ],
+  "press": [
+    {
+      "title": "Nữ sinh Bách Khoa cùng niềm đam mê cầm mic: hành trình từ cô ca sĩ nhí đến MC chuyên nghiệp",
+      "source": "Nhịp Sống Sao",
+      "url": "https://nhipsongsao.vn/nu-sinh-bach-khoa-cung-niem-dam-me-cam-mic-hanh-trinh-tu-co-ca-si-nhi-den-mc-chuyen-nghiep/",
+      "image": "images/uploads/chan-dung-ghe-nen-do.jpg"
+    }
+  ]
+}

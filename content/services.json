@@ -1,0 +1,10 @@
+{
+  "items": [
+    { "icon": "mic", "title": "Hội thảo & Talkshow", "description": "Dẫn dắt phiên thảo luận, giới thiệu diễn giả, điều phối giao lưu và hỏi đáp với khán giả." },
+    { "icon": "trophy", "title": "Cuộc thi & Gameshow", "description": "Giữ nhịp cho các cuộc thi kiến thức, vòng chung kết, mang đến không khí hồi hộp mà vẫn công bằng." },
+    { "icon": "music", "title": "Đêm nhạc & Minishow", "description": "Kết nối các tiết mục, tạo cảm xúc liền mạch cho chương trình âm nhạc và nghệ thuật." },
+    { "icon": "school", "title": "Sự kiện trường học & sinh viên", "description": "Lễ tri ân, lễ kiện toàn, tour trải nghiệm, hoạt động tình nguyện và các chương trình Đoàn – Hội." },
+    { "icon": "briefcase", "title": "Sự kiện doanh nghiệp", "description": "Khai mạc, ra mắt, gặp mặt, giải thể thao… dẫn dắt trang trọng, đúng kịch bản và thời gian." },
+    { "icon": "headphones", "title": "Voice talent & Bản tin", "description": "Thu âm lồng tiếng, đọc bản tin, dẫn chương trình trước ống kính và trên nền tảng số." }
+  ]
+}

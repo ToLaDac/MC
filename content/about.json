@@ -1,0 +1,17 @@
+{
+  "heading": "Xin chào, mình là Huyền Trang",
+  "image": "images/uploads/chan-dung-mic-nen-do.jpg",
+  "bio": "Mình là Nguyễn Huyền Trang, MC/VJ và là sinh viên ngành Công nghệ Giáo dục, Khoa Khoa học & Công nghệ Giáo dục, Đại học Bách Khoa Hà Nội. Mình đã tốt nghiệp khoá MC chuyên nghiệp K40 và khoá luyện giọng nói tại Học viện Kỹ năng mềm ST Lighthouse.\n\nTừ vị trí trưởng ban phát thanh thời THPT đến sân khấu hội thảo, talkshow, minishow âm nhạc và các cuộc thi kiến thức, mình luôn chuẩn bị kỹ lưỡng, ứng biến linh hoạt và giữ cho mỗi chương trình một nhịp điệu ấm áp, gần gũi.",
+  "facts": [
+    { "label": "Nghề nghiệp", "value": "MC · VJ · Voice Talent" },
+    { "label": "Học vấn", "value": "Công nghệ Giáo dục – ĐH Bách Khoa Hà Nội" },
+    { "label": "Đào tạo", "value": "MC chuyên nghiệp K40 – Học viện Kỹ năng mềm ST Lighthouse" },
+    { "label": "Thế mạnh", "value": "Talkshow, hội thảo, cuộc thi, sự kiện sinh viên & âm nhạc" }
+  ],
+  "stats": [
+    { "prefix": "", "number": 13, "suffix": "+", "label": "Chương trình đã dẫn" },
+    { "prefix": "Top ", "number": 16, "suffix": "", "label": "HI MC 2026" },
+    { "prefix": "Top ", "number": 10, "suffix": "", "label": "Speak Up DNU 2026" },
+    { "prefix": "", "number": 2, "suffix": "", "label": "Giải thưởng sáng tạo & nghiên cứu" }
+  ]
+}

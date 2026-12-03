@@ -1,0 +1,24 @@
+{
+  "items": [
+    { "image": "images/uploads/ao-dai-do-quat.jpg", "caption": "Áo dài đỏ" },
+    { "image": "images/uploads/edtech-expo-1.jpg", "caption": "EdTech Expo 2025" },
+    { "image": "images/uploads/san-khau-hue.jpg", "caption": "Trên sân khấu" },
+    { "image": "images/uploads/chung-ket-vay-vang.jpg", "caption": "Đêm chung kết" },
+    { "image": "images/uploads/phong-thu-2.jpg", "caption": "Phòng thu" },
+    { "image": "images/uploads/talkshow-alumni-1.jpg", "caption": "Talkshow" },
+    { "image": "images/uploads/mashup-vay-trang.jpg", "caption": "Mashup" },
+    { "image": "images/uploads/ao-dai-rong-vang.jpg", "caption": "Áo dài rồng vàng" },
+    { "image": "images/uploads/studio-ao-be-mic.jpg", "caption": "Studio" },
+    { "image": "images/uploads/hoi-truong-vay-trang.jpg", "caption": "Hội trường" },
+    { "image": "images/uploads/talkshow-alumni-khan-gia.jpg", "caption": "Talkshow cùng khán giả" },
+    { "image": "images/uploads/chan-dung-mic-nen-do.jpg", "caption": "Chân dung" },
+    { "image": "images/uploads/edtech-expo-2.jpg", "caption": "EdTech Expo 2025" },
+    { "image": "images/uploads/studio-sol-da.jpg", "caption": "Studio" },
+    { "image": "images/uploads/phong-thu-1.jpg", "caption": "Phòng thu" },
+    { "image": "images/uploads/red-music-society.jpg", "caption": "Red Music Society" },
+    { "image": "images/uploads/studio-ao-be.jpg", "caption": "Studio" },
+    { "image": "images/uploads/talkshow-alumni-2.jpg", "caption": "Workshop" },
+    { "image": "images/uploads/edtech-expo-3.jpg", "caption": "EdTech Expo 2025" },
+    { "image": "images/uploads/chan-dung-ghe-nen-do.jpg", "caption": "Chân dung" }
+  ]
+}
