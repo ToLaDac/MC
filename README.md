@@ -1,4 +1,4 @@
-# Đồ Án 2
+# web
 
 Website tĩnh giới thiệu đồ án (HTML, CSS, JavaScript).
 
