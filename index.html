@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đồ Án 2</title>
+  <meta name="description" content="Website giới thiệu Đồ Án 2: mục tiêu, tính năng, công nghệ và thành viên nhóm.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="#" class="logo">Đồ Án <span>2</span></a>
+      <button class="nav__toggle" aria-label="Mở menu" aria-expanded="false">☰</button>
+      <nav class="nav__links">
+        <a href="#gioi-thieu">Giới thiệu</a>
+        <a href="#tinh-nang">Tính năng</a>
+        <a href="#cong-nghe">Công nghệ</a>
+        <a href="#thanh-vien">Thành viên</a>
+        <a href="#lien-he">Liên hệ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="hero__tag">Đồ án môn học</p>
+        <h1>Tên đề tài của bạn đặt ở đây</h1>
+        <p class="hero__sub">Một câu ngắn mô tả đồ án giải quyết vấn đề gì và dành cho ai.</p>
+        <div class="hero__actions">
+          <a href="#gioi-thieu" class="btn btn--primary">Tìm hiểu thêm</a>
+          <a href="#lien-he" class="btn btn--ghost">Liên hệ</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="gioi-thieu" class="section">
+      <div class="container two-col">
+        <div>
+          <h2>Giới thiệu</h2>
+          <p>Mô tả bối cảnh và lý do chọn đề tài. Vấn đề hiện tại là gì, tại sao cần giải quyết?</p>
+          <p>Mục tiêu của đồ án: liệt kê những gì nhóm muốn đạt được sau khi hoàn thành.</p>
+        </div>
+        <ul class="stats">
+          <li><strong>3</strong><span>Thành viên</span></li>
+          <li><strong>12</strong><span>Tuần thực hiện</span></li>
+          <li><strong>5</strong><span>Tính năng chính</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="tinh-nang" class="section section--alt">
+      <div class="container">
+        <h2>Tính năng chính</h2>
+        <div class="cards">
+          <article class="card"><div class="card__icon">🔐</div><h3>Đăng nhập</h3><p>Mô tả ngắn về tính năng này.</p></article>
+          <article class="card"><div class="card__icon">📊</div><h3>Thống kê</h3><p>Mô tả ngắn về tính năng này.</p></article>
+          <article class="card"><div class="card__icon">🔍</div><h3>Tìm kiếm</h3><p>Mô tả ngắn về tính năng này.</p></article>
+          <article class="card"><div class="card__icon">📱</div><h3>Giao diện di động</h3><p>Mô tả ngắn về tính năng này.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="cong-nghe" class="section">
+      <div class="container">
+        <h2>Công nghệ sử dụng</h2>
+        <div class="tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Git &amp; GitHub</span><span>GitHub Pages</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="thanh-vien" class="section section--alt">
+      <div class="container">
+        <h2>Thành viên nhóm</h2>
+        <div class="cards">
+          <article class="member"><div class="avatar">A</div><h3>Thành viên A</h3><p>Trưởng nhóm · Backend</p></article>
+          <article class="member"><div class="avatar">B</div><h3>Thành viên B</h3><p>Frontend</p></article>
+          <article class="member"><div class="avatar">C</div><h3>Thành viên C</h3><p>Kiểm thử · Tài liệu</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="lien-he" class="section">
+      <div class="container narrow">
+        <h2>Liên hệ</h2>
+        <p>Gửi câu hỏi hoặc góp ý cho nhóm.</p>
+        <form class="form" id="contact-form">
+          <input type="text" name="name" placeholder="Họ và tên" required>
+          <input type="email" name="email" placeholder="Email" required>
+          <textarea name="message" rows="4" placeholder="Nội dung" required></textarea>
+          <button type="submit" class="btn btn--primary">Gửi</button>
+          <p class="form__note" id="form-note" hidden>Cảm ơn bạn! (Form demo, chưa gửi dữ liệu đi đâu.)</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> Đồ Án 2</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
