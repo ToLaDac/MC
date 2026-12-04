@@ -12,6 +12,14 @@
       ]
     },
     {
+      "image": "images/uploads/le-kien-toan-1.jpg",
+      "caption": "MC đội SVTN Khoa KH & CNGD",
+      "tags": [
+        "Cá nhân",
+        "Sự kiện"
+      ]
+    },
+    {
       "image": "images/uploads/edtech-expo-san-khau.jpg",
       "caption": "EdTech Expo 2025",
       "tags": [
@@ -140,13 +148,6 @@
       "caption": "EdTech Expo 2025",
       "tags": [
         "Cá nhân",
-        "Sự kiện"
-      ]
-    },
-    {
-      "image": "images/uploads/le-kien-toan-1.jpg",
-      "caption": "Lễ kiện toàn",
-      "tags": [
         "Sự kiện"
       ]
     },
