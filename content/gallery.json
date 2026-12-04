@@ -49,6 +49,14 @@
       ]
     },
     {
+      "image": "images/uploads/studio-sol-da-2.jpg",
+      "caption": "MC bản tin S-World – ST Lighthouse",
+      "tags": [
+        "Cá nhân",
+        "Sự kiện"
+      ]
+    },
+    {
       "image": "images/uploads/san-khau-hue.jpg",
       "caption": "Trên sân khấu",
       "tags": [
@@ -153,13 +161,6 @@
       ]
     },
     {
-      "image": "images/uploads/studio-sol-da-2.jpg",
-      "caption": "Studio",
-      "tags": [
-        "Cá nhân"
-      ]
-    },
-    {
       "image": "images/uploads/talkshow-alumni-khan-gia.jpg",
       "caption": "Talkshow cùng khán giả",
       "tags": [
@@ -198,9 +199,10 @@
     },
     {
       "image": "images/uploads/studio-sol-da.jpg",
-      "caption": "Studio",
+      "caption": "MC bản tin S-World – ST Lighthouse",
       "tags": [
-        "Cá nhân"
+        "Cá nhân",
+        "Sự kiện"
       ]
     },
     {
