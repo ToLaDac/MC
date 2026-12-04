@@ -1,17 +1,49 @@
 {
-  "heading": "Xin chào, mình là Huyền Trang",
+  "heading": "Kính chào Quý đối tác!",
   "image": "images/uploads/chan-dung-mic-nen-do.jpg",
-  "bio": "Mình là Nguyễn Huyền Trang, MC/VJ và là sinh viên ngành Công nghệ Giáo dục, Khoa Khoa học & Công nghệ Giáo dục, Đại học Bách Khoa Hà Nội. Mình đã tốt nghiệp khoá MC chuyên nghiệp K40 và khoá luyện giọng nói tại Học viện Kỹ năng mềm ST Lighthouse.\n\nTừ vị trí trưởng ban phát thanh thời THPT đến sân khấu hội thảo, talkshow, minishow âm nhạc và các cuộc thi kiến thức, mình luôn chuẩn bị kỹ lưỡng, ứng biến linh hoạt và giữ cho mỗi chương trình một nhịp điệu ấm áp, gần gũi.",
+  "bio": "Tôi là Nguyễn Huyền Trang - MC/VJ/Voice Talent, hiện đang theo học ngành Công nghệ Giáo dục, Đại học Bách khoa Hà Nội. Được đào tạo chuyên sâu qua khóa MC chuyên nghiệp và khóa luyện giọng nói tại Học viện Kỹ năng mềm ST Lighthouse, tôi định hình phong cách dẫn dắt dựa trên sự chuẩn xác về ngôn từ, kỹ thuật vững vàng và tư duy biên tập mạch lạc.\n\nTrưởng thành từ vai trò trưởng ban phát thanh THPT đến kinh nghiệm chinh phục đa dạng sân khấu từ hội thảo, talkshow, cuộc thi kiến thức đến các minishow âm nhạc, tôi luôn đề cao sự chỉn chu trong từng khâu chuẩn bị. Với khả năng ứng biến linh hoạt và làm chủ nhịp độ sân khấu, tôi cam kết mang đến cho mỗi chương trình của Quý đối tác một mạch cảm xúc ấm áp, chuyên nghiệp và giàu tính kết nối.",
   "facts": [
-    { "label": "Nghề nghiệp", "value": "MC · VJ · Voice Talent" },
-    { "label": "Học vấn", "value": "Công nghệ Giáo dục – ĐH Bách Khoa Hà Nội" },
-    { "label": "Đào tạo", "value": "MC chuyên nghiệp K40 – Học viện Kỹ năng mềm ST Lighthouse" },
-    { "label": "Thế mạnh", "value": "Talkshow, hội thảo, cuộc thi, sự kiện sinh viên & âm nhạc" }
+    {
+      "label": "Nghề nghiệp",
+      "value": "MC · VJ · Voice Talent"
+    },
+    {
+      "label": "Học vấn",
+      "value": "Công nghệ Giáo dục – ĐH Bách Khoa Hà Nội"
+    },
+    {
+      "label": "Đào tạo",
+      "value": "MC chuyên nghiệp – Học viện Kỹ năng mềm ST Lighthouse"
+    },
+    {
+      "label": "Thế mạnh",
+      "value": "Talkshow, hội thảo, cuộc thi, sự kiện sinh viên & âm nhạc"
+    }
   ],
   "stats": [
-    { "prefix": "", "number": 13, "suffix": "+", "label": "Chương trình đã dẫn" },
-    { "prefix": "Top ", "number": 16, "suffix": "", "label": "HI MC 2026" },
-    { "prefix": "Top ", "number": 10, "suffix": "", "label": "Speak Up DNU 2026" },
-    { "prefix": "", "number": 2, "suffix": "", "label": "Giải thưởng sáng tạo & nghiên cứu" }
+    {
+      "prefix": "",
+      "number": 15,
+      "suffix": "+",
+      "label": "Chương trình đã dẫn"
+    },
+    {
+      "prefix": "Top ",
+      "number": 16,
+      "suffix": "",
+      "label": "HI MC 2026"
+    },
+    {
+      "prefix": "Top ",
+      "number": 10,
+      "suffix": "",
+      "label": "Speak Up DNU 2026"
+    },
+    {
+      "prefix": "",
+      "number": 2,
+      "suffix": "",
+      "label": "Giải thưởng sáng tạo & nghiên cứu"
+    }
   ]
 }

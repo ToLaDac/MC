@@ -1,24 +1,243 @@
 {
+  "categories": [
+    "Cá nhân",
+    "Sự kiện"
+  ],
   "items": [
-    { "image": "images/uploads/ao-dai-do-quat.jpg", "caption": "Áo dài đỏ" },
-    { "image": "images/uploads/edtech-expo-1.jpg", "caption": "EdTech Expo 2025" },
-    { "image": "images/uploads/san-khau-hue.jpg", "caption": "Trên sân khấu" },
-    { "image": "images/uploads/chung-ket-vay-vang.jpg", "caption": "Đêm chung kết" },
-    { "image": "images/uploads/phong-thu-2.jpg", "caption": "Phòng thu" },
-    { "image": "images/uploads/talkshow-alumni-1.jpg", "caption": "Talkshow" },
-    { "image": "images/uploads/mashup-vay-trang.jpg", "caption": "Mashup" },
-    { "image": "images/uploads/ao-dai-rong-vang.jpg", "caption": "Áo dài rồng vàng" },
-    { "image": "images/uploads/studio-ao-be-mic.jpg", "caption": "Studio" },
-    { "image": "images/uploads/hoi-truong-vay-trang.jpg", "caption": "Hội trường" },
-    { "image": "images/uploads/talkshow-alumni-khan-gia.jpg", "caption": "Talkshow cùng khán giả" },
-    { "image": "images/uploads/chan-dung-mic-nen-do.jpg", "caption": "Chân dung" },
-    { "image": "images/uploads/edtech-expo-2.jpg", "caption": "EdTech Expo 2025" },
-    { "image": "images/uploads/studio-sol-da.jpg", "caption": "Studio" },
-    { "image": "images/uploads/phong-thu-1.jpg", "caption": "Phòng thu" },
-    { "image": "images/uploads/red-music-society.jpg", "caption": "Red Music Society" },
-    { "image": "images/uploads/studio-ao-be.jpg", "caption": "Studio" },
-    { "image": "images/uploads/talkshow-alumni-2.jpg", "caption": "Workshop" },
-    { "image": "images/uploads/edtech-expo-3.jpg", "caption": "EdTech Expo 2025" },
-    { "image": "images/uploads/chan-dung-ghe-nen-do.jpg", "caption": "Chân dung" }
+    {
+      "image": "images/uploads/ao-dai-do-quat.jpg",
+      "caption": "Áo dài đỏ",
+      "tags": [
+        "Cá nhân"
+      ]
+    },
+    {
+      "image": "images/uploads/edtech-expo-san-khau.jpg",
+      "caption": "EdTech Expo 2025",
+      "tags": [
+        "Sự kiện"
+      ]
+    },
+    {
+      "image": "images/uploads/chan-dung-ghe-nen-do.jpg",
+      "caption": "Chân dung",
+      "tags": [
+        "Cá nhân"
+      ]
+    },
+    {
+      "image": "images/uploads/le-kien-toan-2.jpg",
+      "caption": "Lễ kiện toàn đội SVTN Khoa KH & CNGD",
+      "tags": [
+        "Sự kiện"
+      ]
+    },
+    {
+      "image": "images/uploads/san-khau-hue.jpg",
+      "caption": "Trên sân khấu",
+      "tags": [
+        "Cá nhân",
+        "Sự kiện"
+      ]
+    },
+    {
+      "image": "images/uploads/chung-ket-vay-vang.jpg",
+      "caption": "Đêm chung kết",
+      "tags": [
+        "Cá nhân",
+        "Sự kiện"
+      ]
+    },
+    {
+      "image": "images/uploads/dong-am-2024.jpg",
+      "caption": "Hoạt động tình nguyện Đông Ấm 2024",
+      "tags": [
+        "Sự kiện"
+      ]
+    },
+    {
+      "image": "images/uploads/ao-dai-do-chong-cam.jpg",
+      "caption": "Áo dài đỏ",
+      "tags": [
+        "Cá nhân"
+      ]
+    },
+    {
+      "image": "images/uploads/red-music-society-2.jpg",
+      "caption": "Red Music Society",
+      "tags": [
+        "Cá nhân",
+        "Sự kiện"
+      ]
+    },
+    {
+      "image": "images/uploads/phong-thu-2.jpg",
+      "caption": "Phòng thu",
+      "tags": [
+        "Cá nhân"
+      ]
+    },
+    {
+      "image": "images/uploads/talkshow-alumni-1.jpg",
+      "caption": "Talkshow",
+      "tags": [
+        "Cá nhân",
+        "Sự kiện"
+      ]
+    },
+    {
+      "image": "images/uploads/ao-dai-xanh-bach-khoa.jpg",
+      "caption": "Áo dài xanh – ĐH Bách Khoa Hà Nội",
+      "tags": [
+        "Cá nhân"
+      ]
+    },
+    {
+      "image": "images/uploads/mashup-vay-trang.jpg",
+      "caption": "Mashup",
+      "tags": [
+        "Cá nhân",
+        "Sự kiện"
+      ]
+    },
+    {
+      "image": "images/uploads/olympia-training.jpg",
+      "caption": "NVT's Olympia Training",
+      "tags": [
+        "Sự kiện"
+      ]
+    },
+    {
+      "image": "images/uploads/ao-dai-rong-vang.jpg",
+      "caption": "Áo dài rồng vàng",
+      "tags": [
+        "Cá nhân"
+      ]
+    },
+    {
+      "image": "images/uploads/studio-ao-be-mic.jpg",
+      "caption": "Studio",
+      "tags": [
+        "Cá nhân"
+      ]
+    },
+    {
+      "image": "images/uploads/tour-trai-nghiem.jpg",
+      "caption": "Tour trải nghiệm",
+      "tags": [
+        "Sự kiện"
+      ]
+    },
+    {
+      "image": "images/uploads/hoi-truong-vay-trang.jpg",
+      "caption": "Hội trường",
+      "tags": [
+        "Cá nhân"
+      ]
+    },
+    {
+      "image": "images/uploads/edtech-expo-1.jpg",
+      "caption": "EdTech Expo 2025",
+      "tags": [
+        "Cá nhân",
+        "Sự kiện"
+      ]
+    },
+    {
+      "image": "images/uploads/le-kien-toan-1.jpg",
+      "caption": "Lễ kiện toàn",
+      "tags": [
+        "Sự kiện"
+      ]
+    },
+    {
+      "image": "images/uploads/studio-sol-da-2.jpg",
+      "caption": "Studio",
+      "tags": [
+        "Cá nhân"
+      ]
+    },
+    {
+      "image": "images/uploads/talkshow-alumni-khan-gia.jpg",
+      "caption": "Talkshow cùng khán giả",
+      "tags": [
+        "Cá nhân",
+        "Sự kiện"
+      ]
+    },
+    {
+      "image": "images/uploads/san-khau-2023.jpg",
+      "caption": "Sân khấu 2023",
+      "tags": [
+        "Sự kiện"
+      ]
+    },
+    {
+      "image": "images/uploads/chan-dung-mic-nen-do.jpg",
+      "caption": "Chân dung",
+      "tags": [
+        "Cá nhân"
+      ]
+    },
+    {
+      "image": "images/uploads/ao-do-hust.jpg",
+      "caption": "ĐH Bách Khoa Hà Nội",
+      "tags": [
+        "Sự kiện"
+      ]
+    },
+    {
+      "image": "images/uploads/edtech-expo-2.jpg",
+      "caption": "EdTech Expo 2025",
+      "tags": [
+        "Cá nhân",
+        "Sự kiện"
+      ]
+    },
+    {
+      "image": "images/uploads/studio-sol-da.jpg",
+      "caption": "Studio",
+      "tags": [
+        "Cá nhân"
+      ]
+    },
+    {
+      "image": "images/uploads/phong-thu-1.jpg",
+      "caption": "Phòng thu",
+      "tags": [
+        "Cá nhân"
+      ]
+    },
+    {
+      "image": "images/uploads/red-music-society.jpg",
+      "caption": "Red Music Society",
+      "tags": [
+        "Cá nhân",
+        "Sự kiện"
+      ]
+    },
+    {
+      "image": "images/uploads/studio-ao-be.jpg",
+      "caption": "Studio",
+      "tags": [
+        "Cá nhân"
+      ]
+    },
+    {
+      "image": "images/uploads/talkshow-alumni-2.jpg",
+      "caption": "Workshop",
+      "tags": [
+        "Cá nhân",
+        "Sự kiện"
+      ]
+    },
+    {
+      "image": "images/uploads/edtech-expo-3.jpg",
+      "caption": "EdTech Expo 2025",
+      "tags": [
+        "Cá nhân",
+        "Sự kiện"
+      ]
+    }
   ]
 }

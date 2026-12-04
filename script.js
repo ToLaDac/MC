@@ -45,6 +45,13 @@
     document.querySelectorAll('[data-bind="settings.name"]').forEach(el => { if (s.name) el.textContent = s.name; });
     const tag = $('[data-bind="settings.tagline"]'); if (tag) tag.textContent = s.tagline || '';
     if (s.hero_image) $('#hero-img').src = src(s.hero_image);
+    const badge = $('#hero-badge');
+    if (badge) {
+      if (s.badge_title || s.badge_text) {
+        $('strong', badge).textContent = s.badge_title || '';
+        $('span', badge).textContent = s.badge_text || '';
+      } else badge.hidden = true;
+    }
     if (s.short_name) document.title = `MC ${s.short_name} – ${(s.roles || []).join(' · ')}`;
 
     // Chữ chạy luân phiên ở hero
@@ -155,13 +162,14 @@
     draw('');
   }
 
-  // Thư viện + lightbox
+  // Thư viện (có tab lọc) + lightbox
   let photos = [], current = 0;
   function renderGallery(d) {
-    photos = (d.items || []).filter(p => p.image);
+    const all = (d.items || []).filter(p => p.image);
+    const cats = (d.categories || []).filter(c => all.some(p => (p.tags || []).includes(c)));
     const PAGE = 12;
+    const grid = $('#gallery'), more = $('#gallery-more'), filters = $('#gallery-filters');
     let shown = 0;
-    const grid = $('#gallery'), more = $('#gallery-more');
     const add = () => {
       const next = photos.slice(shown, shown + PAGE);
       grid.insertAdjacentHTML('beforeend', next.map((p, k) => `
@@ -173,7 +181,20 @@
       more.hidden = shown >= photos.length;
       observe(grid);
     };
-    add();
+    const draw = cat => {
+      photos = cat ? all.filter(p => (p.tags || []).includes(cat)) : all;
+      grid.innerHTML = ''; shown = 0; add();
+    };
+    if (cats.length) {
+      filters.innerHTML = ['', ...cats].map((c, i) =>
+        `<button type="button" data-cat="${esc(c)}"${i ? '' : ' class="is-active"'}>${c ? esc(c) : 'Tất cả'}</button>`).join('');
+      filters.addEventListener('click', ev => {
+        const b = ev.target.closest('button'); if (!b) return;
+        filters.querySelectorAll('button').forEach(x => x.classList.toggle('is-active', x === b));
+        draw(b.dataset.cat);
+      });
+    } else filters.hidden = true;
+    draw('');
     more.addEventListener('click', add);
     grid.addEventListener('click', e => { const b = e.target.closest('.gallery__item'); if (b) openLb(+b.dataset.i); });
   }
@@ -210,20 +231,41 @@
     } catch { return null; }
   };
   function renderMedia(d) {
-    $('#videos').innerHTML = (d.videos || []).map(v => {
-      const y = ytInfo(v.url); if (!y) return '';
-      return `<div class="video reveal">
+    const card = v => {
+      if (v.file) {
+        return `<div class="video video--file${v.vertical ? ' video--vertical' : ''} reveal">
+          <div class="video__frame">
+            <video controls playsinline preload="none"${v.poster ? ` poster="${esc(src(v.poster))}"` : ''} src="${esc(src(v.file))}"></video>
+          </div>
+          <h3>${esc(v.title)}</h3>
+        </div>`;
+      }
+      const y = ytInfo(v.url || ''); if (!y) return '';
+      return `<div class="video video--wide reveal">
         <div class="video__frame" data-id="${esc(y.id)}" data-start="${y.start}">
-          <img src="https://i.ytimg.com/vi/${esc(y.id)}/hqdefault.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='images/uploads/san-khau-hue.jpg'">
+          <img src="${v.poster ? esc(src(v.poster)) : `https://i.ytimg.com/vi/${esc(y.id)}/hqdefault.jpg`}" alt="" loading="lazy" onerror="this.onerror=null;this.src='images/uploads/san-khau-hue.jpg'">
           <button class="video__play" type="button" aria-label="Phát video ${esc(v.title)}"><span>${icon('play')}</span></button>
         </div>
         <h3>${esc(v.title)}</h3>
       </div>`;
-    }).join('');
+    };
+    const vids = d.videos || [];
+    const wide = vids.filter(v => !v.vertical), tall = vids.filter(v => v.vertical);
+    $('#videos').innerHTML = `<div class="videos__row">${wide.map(card).join('')}</div>` +
+      (tall.length ? `<div class="videos__row videos__row--tall">${tall.map(card).join('')}</div>` : '');
     $('#videos').addEventListener('click', e => {
-      const f = e.target.closest('.video__frame'); if (!f || f.querySelector('iframe')) return;
+      const f = e.target.closest('.video__frame[data-id]'); if (!f || f.querySelector('iframe')) return;
       f.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(f.dataset.id)}?autoplay=1&start=${+f.dataset.start || 0}" title="Video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
     });
+    // Chỉ phát 1 video/audio tại một thời điểm
+    document.addEventListener('play', e => {
+      document.querySelectorAll('#video video, #video audio').forEach(m => { if (m !== e.target) m.pause(); });
+    }, true);
+    $('#audios').innerHTML = (d.audios || []).filter(a => a.file).map(a => `
+      <div class="audio reveal">
+        <span class="audio__icon">${icon('headphones')}</span>
+        <div class="audio__body"><h3>${esc(a.title)}</h3><audio controls preload="none" src="${esc(src(a.file))}"></audio></div>
+      </div>`).join('');
     $('#press').innerHTML = (d.press || []).map(p => `
       <a class="press__item reveal" href="${esc(p.url)}" target="_blank" rel="noopener">
         ${p.image ? `<img src="${esc(src(p.image))}" alt="" loading="lazy">` : '<span></span>'}

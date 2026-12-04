@@ -40,7 +40,7 @@
       <div class="hero__glow"></div>
       <div class="container hero__inner">
         <div class="hero__text">
-          <p class="eyebrow reveal">Xin chào, mình là</p>
+          <p class="eyebrow reveal">Xin chào, tôi là</p>
           <h1 class="hero__name reveal" data-bind="settings.name">Nguyễn Huyền Trang</h1>
           <p class="hero__roles reveal"><span class="hero__role" id="role-rotator">MC</span><span class="caret"></span></p>
           <p class="hero__tagline reveal" data-bind="settings.tagline"></p>
@@ -52,7 +52,7 @@
         </div>
         <div class="hero__visual reveal">
           <div class="arch"><img id="hero-img" src="images/uploads/chan-dung-ghe-nen-do.jpg" alt="MC Huyền Trang"></div>
-          <div class="hero__badge"><strong>K40</strong><span>MC chuyên nghiệp<br>ST Lighthouse</span></div>
+          <div class="hero__badge" id="hero-badge"><strong data-bind="settings.badge_title">Top 16</strong><span data-bind="settings.badge_text">HI MC 2026</span></div>
         </div>
       </div>
       <a href="#gioi-thieu" class="scroll-hint" aria-label="Cuộn xuống"><span></span></a>
@@ -125,6 +125,7 @@
           <p class="eyebrow reveal">Thư viện</p>
           <h2 class="title reveal">Khoảnh khắc <em>trên sân khấu</em></h2>
         </div>
+        <div class="filters reveal" id="gallery-filters"></div>
         <div class="gallery" id="gallery"></div>
         <div class="center"><button class="btn btn--red" id="gallery-more" hidden>Xem thêm ảnh</button></div>
       </div>
@@ -138,6 +139,7 @@
           <h2 class="title reveal">Xem Trang <em>dẫn chương trình</em></h2>
         </div>
         <div class="videos" id="videos"></div>
+        <div class="audios" id="audios"></div>
         <div class="press" id="press"></div>
       </div>
     </section>

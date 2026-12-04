@@ -30,6 +30,8 @@ collections:
           - { name: roles, label: "Vai trò (chữ chạy ở đầu trang)", widget: list, field: { name: role, label: "Vai trò", widget: string } }
           - { name: tagline, label: "Câu giới thiệu ngắn", widget: text }
           - { name: hero_image, label: "Ảnh lớn đầu trang (nên chọn ảnh dọc)", widget: image }
+          - { name: badge_title, label: "Huy hiệu cạnh ảnh – chữ lớn (vd: Top 16). Để trống cả 2 ô để ẩn huy hiệu", widget: string, required: false }
+          - { name: badge_text, label: "Huy hiệu cạnh ảnh – chữ nhỏ (vd: HI MC 2026)", widget: string, required: false }
           - { name: phone, label: "Số điện thoại", widget: string }
           - { name: zalo, label: "Số Zalo", widget: string }
           - { name: email, label: "Email", widget: string }
@@ -125,13 +127,15 @@ collections:
         label: "6. Thư viện ảnh"
         file: content/gallery.json
         fields:
+          - { name: categories, label: "Tab lọc ảnh (nút 'Tất cả' tự có sẵn)", widget: list, field: { name: category, label: "Tên tab", widget: string } }
           - name: items
-            label: "Ảnh"
+            label: "Ảnh (ảnh đầu danh sách hiện trước)"
             widget: list
             summary: "{{fields.caption}}"
             fields:
               - { name: image, label: "Ảnh", widget: image }
               - { name: caption, label: "Chú thích", widget: string, required: false }
+              - { name: tags, label: "Thuộc tab nào (gõ đúng tên tab ở trên, có thể chọn nhiều)", widget: list, required: false, field: { name: tag, label: "Tab", widget: string } }
 
       # ---------- Video & báo chí ----------
       - name: media
@@ -139,11 +143,23 @@ collections:
         file: content/media.json
         fields:
           - name: videos
-            label: "Video YouTube"
+            label: "Video (dán link YouTube HOẶC tải file video lên)"
             widget: list
+            summary: "{{fields.title}}"
             fields:
               - { name: title, label: "Tên video", widget: string }
-              - { name: url, label: "Link YouTube (dán link, có thể kèm &t=… để bắt đầu từ phút mong muốn)", widget: string }
+              - { name: url, label: "Link YouTube (có thể kèm &t=… để bắt đầu từ phút mong muốn)", widget: string, required: false }
+              - { name: file, label: "Hoặc file video .mp4 (nên dưới 20MB)", widget: file, required: false, media_folder: "/media", public_folder: "/media" }
+              - { name: poster, label: "Ảnh bìa video (không bắt buộc)", widget: image, required: false, media_folder: "/media", public_folder: "/media" }
+              - { name: vertical, label: "Video quay dọc (điện thoại)", widget: boolean, required: false, default: false }
+          - name: audios
+            label: "File thu âm (Voice Talent)"
+            widget: list
+            required: false
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: "Tên bản thu", widget: string }
+              - { name: file, label: "File âm thanh .mp3", widget: file, media_folder: "/media", public_folder: "/media" }
           - name: press
             label: "Báo chí đưa tin"
             widget: list

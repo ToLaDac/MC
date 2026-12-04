@@ -1,12 +1,59 @@
 {
   "videos": [
-    { "title": "Video dẫn chương trình", "url": "https://www.youtube.com/watch?v=hKnhG_KH-M8&t=5523s" }
+    {
+      "title": "Video dẫn chương trình",
+      "url": "https://www.youtube.com/watch?v=hKnhG_KH-M8&t=5523s",
+      "file": "",
+      "poster": "",
+      "vertical": false
+    },
+    {
+      "title": "Bản tin S World News – Học viện Kỹ năng mềm ST Lighthouse",
+      "url": "",
+      "file": "media/dan-ban-tin.mp4",
+      "poster": "media/dan-ban-tin.jpg",
+      "vertical": false
+    },
+    {
+      "title": "Lễ tổng kết dự án REACH – \"Hướng tới tương lai chuyển đổi số ở Việt Nam\"",
+      "url": "",
+      "file": "media/doanh-nghiep-reach-1.mp4",
+      "poster": "media/doanh-nghiep-reach-1.jpg",
+      "vertical": false
+    },
+    {
+      "title": "Lễ tổng kết dự án REACH – trích đoạn 2",
+      "url": "",
+      "file": "media/doanh-nghiep-reach-2.mp4",
+      "poster": "media/doanh-nghiep-reach-2.jpg",
+      "vertical": false
+    },
+    {
+      "title": "Show âm nhạc \"Mùa xuân bên cửa sổ\" – Red Music Society",
+      "url": "",
+      "file": "media/show-am-nhac-1.mp4",
+      "poster": "media/show-am-nhac-1.jpg",
+      "vertical": true
+    },
+    {
+      "title": "Show âm nhạc \"Mùa xuân bên cửa sổ\" – trích đoạn 2",
+      "url": "",
+      "file": "media/show-am-nhac-2.mp4",
+      "poster": "media/show-am-nhac-2.jpg",
+      "vertical": true
+    }
+  ],
+  "audios": [
+    {
+      "title": "Thu âm bản tin (Voice Talent)",
+      "file": "media/thu-am-ban-tin.mp3"
+    }
   ],
   "press": [
     {
-      "title": "Nữ sinh Bách Khoa cùng niềm đam mê cầm mic: hành trình từ cô ca sĩ nhí đến MC chuyên nghiệp",
-      "source": "Nhịp Sống Sao",
-      "url": "https://nhipsongsao.vn/nu-sinh-bach-khoa-cung-niem-dam-me-cam-mic-hanh-trinh-tu-co-ca-si-nhi-den-mc-chuyen-nghiep/",
+      "title": "Nguyễn Huyền Trang – Nữ sinh Bách Khoa và hành trình dám ước mơ trở thành MC chuyên nghiệp",
+      "source": "Thế Hệ Trẻ Việt",
+      "url": "https://thehetreviet.vn/nguyen-huyen-trang-nu-sinh-bach-khoa-va-hanh-trinh-dam-uoc-mo-tro-thanh-mc-chuyen-nghiep/",
       "image": "images/uploads/chan-dung-ghe-nen-do.jpg"
     }
   ]
