@@ -65,6 +65,13 @@
       ]
     },
     {
+      "image": "images/uploads/olympia-training.jpg",
+      "caption": "MC chung kết Olympia Whiz League",
+      "tags": [
+        "Sự kiện"
+      ]
+    },
+    {
       "image": "images/uploads/chung-ket-vay-vang.jpg",
       "caption": "Đêm chung kết",
       "tags": [
@@ -114,13 +121,6 @@
       "caption": "Mashup",
       "tags": [
         "Cá nhân",
-        "Sự kiện"
-      ]
-    },
-    {
-      "image": "images/uploads/olympia-training.jpg",
-      "caption": "NVT's Olympia Training",
-      "tags": [
         "Sự kiện"
       ]
     },
